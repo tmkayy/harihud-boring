@@ -92,7 +92,7 @@ Scheme
 		GraphPanel.BgColor				"TransparentBlack"
 
 		Label.TextDullColor				"DullWhite"
-		Label.TextColor					"238 54 54 255"
+		Label.TextColor					"255 165 0 255"
 		Label.TextBrightColor				"White"
 		Label.SelectedTextColor				"White"
 		Label.BgColor					"0 0 0 0"
